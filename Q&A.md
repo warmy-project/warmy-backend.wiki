@@ -1,7 +1,5 @@
 # Perguntas e respostas
 
-Peço desculpas pela falta de detalhes nas respostas anteriores. Aqui estão respostas mais completas para cada pergunta:
-
 **1. Quais são os principais requisitos de backend para a aplicação de doação de agasalho com geolocalização?**
    - Os principais requisitos de backend incluem o desenvolvimento de APIs para o cadastro de doadores e entidades, autenticação de usuários, integração com serviços de geolocalização para buscar a localização dos doadores e pontos de coleta, e implementação de funcionalidades para o gerenciamento e busca de doações.
 
